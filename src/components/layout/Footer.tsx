@@ -10,9 +10,9 @@ const Footer = () => {
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
               <div className="h-8 w-8 rounded bg-gradient-hero flex items-center justify-center">
-                <span className="text-sm font-bold text-primary-foreground">S</span>
+                <span className="text-sm font-bold text-primary-foreground">M</span>
               </div>
-              <span className="font-heading font-bold text-xl text-primary">SecureStock</span>
+              <span className="font-heading font-bold text-xl text-primary">Mizoule SA™</span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
               Votre partenaire de confiance pour tous vos besoins de stockage sécurisé. 
@@ -86,7 +86,7 @@ const Footer = () => {
 
         <div className="border-t mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-sm text-muted-foreground">
-            © 2024 SecureStock. Tous droits réservés.
+            © 2024 Mizoule SA™. Tous droits réservés.
           </p>
           <div className="flex space-x-4 mt-4 md:mt-0">
             <Link to="/mentions-legales" className="text-sm text-muted-foreground hover:text-primary transition-colors">

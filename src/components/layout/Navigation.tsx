@@ -24,9 +24,9 @@ const Navigation = () => {
         {/* Logo */}
         <Link to="/" className="flex items-center space-x-2">
           <div className="h-8 w-8 rounded bg-gradient-hero flex items-center justify-center">
-            <span className="text-sm font-bold text-primary-foreground">S</span>
+            <span className="text-sm font-bold text-primary-foreground">M</span>
           </div>
-          <span className="font-heading font-bold text-xl text-primary">SecureStock</span>
+          <span className="font-heading font-bold text-xl text-primary">Mizoule SA™</span>
         </Link>
 
         {/* Desktop Navigation */}

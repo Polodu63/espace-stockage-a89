@@ -89,7 +89,7 @@ const Home = () => {
             <div className="flex flex-col sm:flex-row gap-4">
               <Button variant="secondary" size="lg" className="text-lg">
                 <Phone className="mr-2 h-5 w-5" />
-                04 73 XX XX XX
+                +33 6 13 81 10 37
               </Button>
               <Button variant="outline" size="lg" className="text-lg border-white text-white hover:bg-white hover:text-primary">
                 Devis Gratuit
@@ -166,7 +166,7 @@ const Home = () => {
         <div className="container">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold font-heading mb-4">
-              Pourquoi Choisir SecureStock ?
+              Pourquoi Choisir Mizoule SA™ ?
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
               Nos avantages qui font la différence pour votre tranquillité d'esprit
