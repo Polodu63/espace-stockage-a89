@@ -48,7 +48,7 @@ const Navigation = () => {
         <div className="hidden lg:flex items-center space-x-4">
           <div className="flex items-center space-x-2 text-sm text-muted-foreground">
             <Phone className="h-4 w-4" />
-            <span>04 73 XX XX XX</span>
+            <span>+33 6 13 81 10 37</span>
           </div>
           <Button variant="hero" size="sm">
             Devis Gratuit
@@ -80,7 +80,7 @@ const Navigation = () => {
               <div className="border-t pt-4 mt-6">
                 <div className="flex items-center space-x-2 text-sm text-muted-foreground mb-4">
                   <Phone className="h-4 w-4" />
-                  <span>04 73 XX XX XX</span>
+                  <span>+33 6 13 81 10 37</span>
                 </div>
                 <div className="flex items-center space-x-2 text-sm text-muted-foreground mb-4">
                   <Mail className="h-4 w-4" />
