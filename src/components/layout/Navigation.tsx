@@ -84,7 +84,7 @@ const Navigation = () => {
                 </div>
                 <div className="flex items-center space-x-2 text-sm text-muted-foreground mb-4">
                   <Mail className="h-4 w-4" />
-                  <span>contact@securestock.fr</span>
+                  <span>gestion.garages@gmail.com</span>
                 </div>
                 <Button variant="hero" className="w-full">
                   Devis Gratuit
